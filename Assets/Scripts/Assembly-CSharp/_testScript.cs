@@ -6,7 +6,6 @@ public class _testScript : MonoBehaviour
 	private void Start()
 	{
 	}
-
 	private void OnEnable()
 	{
 		Debug.Log("Enabled");
