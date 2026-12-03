@@ -20,6 +20,7 @@ public class _testScript : MonoBehaviour
 		instance4.onScoreMultiplierChanged = (Action)Delegate.Combine(instance4.onScoreMultiplierChanged, new Action(OnScoreMultiplierChanged));
 	}
 
+
 	private void OnDisable()
 	{
 		Debug.Log("Disabled");
